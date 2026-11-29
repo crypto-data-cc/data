@@ -2940,8 +2940,8 @@
           "totalLiquidityUSD": 151682162
         },
         {
-          "date": 1795835195,
-          "totalLiquidityUSD": 151695030
+          "date": 1795915247,
+          "totalLiquidityUSD": 152097667
         }
       ],
       "tokensInUsd": [
@@ -14600,8 +14600,8 @@
       "totalLiquidityUSD": 151682162
     },
     {
-      "date": 1795835195,
-      "totalLiquidityUSD": 151695030
+      "date": 1795915247,
+      "totalLiquidityUSD": 152097667
     }
   ],
   "tokensInUsd": [
@@ -23345,7 +23345,7 @@
     }
   ],
   "currentChainTvls": {
-    "Hyperliquid L1": 151695030.55746
+    "Hyperliquid L1": 152097667.48268
   },
   "raises": [],
   "hacks": [],

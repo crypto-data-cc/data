@@ -1309,7 +1309,11 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1795831943,
+          "date": 1795910400,
+          "totalLiquidityUSD": 0
+        },
+        {
+          "date": 1795918487,
           "totalLiquidityUSD": 0
         }
       ],
@@ -2889,7 +2893,11 @@
           "tokens": {}
         },
         {
-          "date": 1795831943,
+          "date": 1795910400,
+          "tokens": {}
+        },
+        {
+          "date": 1795918487,
           "tokens": {}
         }
       ],
@@ -4469,7 +4477,11 @@
           "tokens": {}
         },
         {
-          "date": 1795831943,
+          "date": 1795910400,
+          "tokens": {}
+        },
+        {
+          "date": 1795918487,
           "tokens": {}
         }
       ]
@@ -11753,8 +11765,12 @@
           "totalLiquidityUSD": 540299
         },
         {
-          "date": 1795831943,
+          "date": 1795910400,
           "totalLiquidityUSD": 540299
+        },
+        {
+          "date": 1795918487,
+          "totalLiquidityUSD": 540310
         }
       ],
       "tokensInUsd": [
@@ -55070,11 +55086,19 @@
           }
         },
         {
-          "date": 1795831943,
+          "date": 1795910400,
           "tokens": {
             "USDC": 540286.68538,
-            "SYRUPUSDC": 7.98726,
-            "LBTC": 5.04128
+            "SYRUPUSDC": 7.98788,
+            "LBTC": 4.96919
+          }
+        },
+        {
+          "date": 1795918487,
+          "tokens": {
+            "USDC": 540297.12973,
+            "SYRUPUSDC": 7.98909,
+            "LBTC": 4.97048
           }
         }
       ],
@@ -98391,7 +98415,15 @@
           }
         },
         {
-          "date": 1795831943,
+          "date": 1795910400,
+          "tokens": {
+            "USDC": 540340.71945,
+            "SYRUPUSDC": 6.6873,
+            "LBTC": 8e-05
+          }
+        },
+        {
+          "date": 1795918487,
           "tokens": {
             "USDC": 540340.71945,
             "SYRUPUSDC": 6.6873,
@@ -99655,7 +99687,11 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1795831943,
+          "date": 1795910400,
+          "totalLiquidityUSD": 0
+        },
+        {
+          "date": 1795918487,
           "totalLiquidityUSD": 0
         }
       ],
@@ -101235,7 +101271,11 @@
           "tokens": {}
         },
         {
-          "date": 1795831943,
+          "date": 1795910400,
+          "tokens": {}
+        },
+        {
+          "date": 1795918487,
           "tokens": {}
         }
       ],
@@ -102815,7 +102855,11 @@
           "tokens": {}
         },
         {
-          "date": 1795831943,
+          "date": 1795910400,
+          "tokens": {}
+        },
+        {
+          "date": 1795918487,
           "tokens": {}
         }
       ]
@@ -110099,8 +110143,12 @@
       "totalLiquidityUSD": 540299
     },
     {
-      "date": 1795831943,
+      "date": 1795910400,
       "totalLiquidityUSD": 540299
+    },
+    {
+      "date": 1795918487,
+      "totalLiquidityUSD": 540310
     }
   ],
   "tokensInUsd": [
@@ -153416,11 +153464,19 @@
       }
     },
     {
-      "date": 1795831943,
+      "date": 1795910400,
       "tokens": {
         "USDC": 540286.68538,
-        "SYRUPUSDC": 7.98726,
-        "LBTC": 5.04128
+        "SYRUPUSDC": 7.98788,
+        "LBTC": 4.96919
+      }
+    },
+    {
+      "date": 1795918487,
+      "tokens": {
+        "USDC": 540297.12973,
+        "SYRUPUSDC": 7.98909,
+        "LBTC": 4.97048
       }
     }
   ],
@@ -196737,7 +196793,15 @@
       }
     },
     {
-      "date": 1795831943,
+      "date": 1795910400,
+      "tokens": {
+        "USDC": 540340.71945,
+        "SYRUPUSDC": 6.6873,
+        "LBTC": 8e-05
+      }
+    },
+    {
+      "date": 1795918487,
       "tokens": {
         "USDC": 540340.71945,
         "SYRUPUSDC": 6.6873,
@@ -196747,7 +196811,7 @@
   ],
   "currentChainTvls": {
     "Solana-staking": 0,
-    "Solana": 540299.71391,
+    "Solana": 540310.0893,
     "staking": 0
   },
   "raises": [

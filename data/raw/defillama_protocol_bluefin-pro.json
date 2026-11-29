@@ -2041,8 +2041,12 @@
           "totalLiquidityUSD": 1062003
         },
         {
-          "date": 1795837343,
-          "totalLiquidityUSD": 1063009
+          "date": 1795910400,
+          "totalLiquidityUSD": 1007211
+        },
+        {
+          "date": 1795918115,
+          "totalLiquidityUSD": 1007211
         }
       ],
       "tokensInUsd": [
@@ -5041,9 +5045,15 @@
           }
         },
         {
-          "date": 1795837343,
+          "date": 1795910400,
           "tokens": {
-            "USDC": 1063009.59144
+            "USDC": 1007211.70718
+          }
+        },
+        {
+          "date": 1795918115,
+          "tokens": {
+            "USDC": 1007211.70718
           }
         }
       ],
@@ -8043,9 +8053,15 @@
           }
         },
         {
-          "date": 1795837343,
+          "date": 1795910400,
           "tokens": {
-            "USDC": 1063246.59466
+            "USDC": 1007435.69233
+          }
+        },
+        {
+          "date": 1795918115,
+          "tokens": {
+            "USDC": 1007435.69233
           }
         }
       ]
@@ -9997,8 +10013,12 @@
           "totalLiquidityUSD": 618627
         },
         {
-          "date": 1795837343,
-          "totalLiquidityUSD": 624901
+          "date": 1795910400,
+          "totalLiquidityUSD": 596162
+        },
+        {
+          "date": 1795918115,
+          "totalLiquidityUSD": 590966
         }
       ],
       "tokensInUsd": [
@@ -12919,9 +12939,15 @@
           }
         },
         {
-          "date": 1795837343,
+          "date": 1795910400,
           "tokens": {
-            "BLUE": 624901.87421
+            "BLUE": 596162.0473
+          }
+        },
+        {
+          "date": 1795918115,
+          "tokens": {
+            "BLUE": 590966.9189
           }
         }
       ],
@@ -15843,7 +15869,13 @@
           }
         },
         {
-          "date": 1795837343,
+          "date": 1795910400,
+          "tokens": {
+            "BLUE": 97715081.79
+          }
+        },
+        {
+          "date": 1795918115,
           "tokens": {
             "BLUE": 97715081.79
           }
@@ -17797,8 +17829,12 @@
           "totalLiquidityUSD": 618627
         },
         {
-          "date": 1795837343,
-          "totalLiquidityUSD": 624901
+          "date": 1795910400,
+          "totalLiquidityUSD": 596162
+        },
+        {
+          "date": 1795918115,
+          "totalLiquidityUSD": 590966
         }
       ],
       "tokensInUsd": [
@@ -20719,9 +20755,15 @@
           }
         },
         {
-          "date": 1795837343,
+          "date": 1795910400,
           "tokens": {
-            "BLUE": 624901.87421
+            "BLUE": 596162.0473
+          }
+        },
+        {
+          "date": 1795918115,
+          "tokens": {
+            "BLUE": 590966.9189
           }
         }
       ],
@@ -23643,7 +23685,13 @@
           }
         },
         {
-          "date": 1795837343,
+          "date": 1795910400,
+          "tokens": {
+            "BLUE": 97715081.79
+          }
+        },
+        {
+          "date": 1795918115,
           "tokens": {
             "BLUE": 97715081.79
           }
@@ -25649,8 +25697,12 @@
       "totalLiquidityUSD": 1062003
     },
     {
-      "date": 1795837343,
-      "totalLiquidityUSD": 1063009
+      "date": 1795910400,
+      "totalLiquidityUSD": 1007211
+    },
+    {
+      "date": 1795918115,
+      "totalLiquidityUSD": 1007211
     }
   ],
   "tokensInUsd": [
@@ -28649,9 +28701,15 @@
       }
     },
     {
-      "date": 1795837343,
+      "date": 1795910400,
       "tokens": {
-        "USDC": 1063009.59144
+        "USDC": 1007211.70718
+      }
+    },
+    {
+      "date": 1795918115,
+      "tokens": {
+        "USDC": 1007211.70718
       }
     }
   ],
@@ -31651,16 +31709,22 @@
       }
     },
     {
-      "date": 1795837343,
+      "date": 1795910400,
       "tokens": {
-        "USDC": 1063246.59466
+        "USDC": 1007435.69233
+      }
+    },
+    {
+      "date": 1795918115,
+      "tokens": {
+        "USDC": 1007435.69233
       }
     }
   ],
   "currentChainTvls": {
-    "Sui": 1063009.59144,
-    "Sui-staking": 624901.87421,
-    "staking": 624901.87421
+    "Sui": 1007211.70718,
+    "Sui-staking": 590966.9189,
+    "staking": 590966.9189
   },
   "raises": [],
   "hacks": [],
@@ -31671,7 +31735,7 @@
     "Bluefin Spot",
     "Bluefin Pro",
     "Bluefin Legacy",
-    "AlphaLend",
-    "Bluefin7K Aggregator"
+    "Bluefin7K Aggregator",
+    "AlphaLend"
   ]
 }
