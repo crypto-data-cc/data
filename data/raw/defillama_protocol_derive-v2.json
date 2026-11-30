@@ -3569,7 +3569,11 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "totalLiquidityUSD": 0
+        },
+        {
+          "date": 1796008235,
           "totalLiquidityUSD": 0
         }
       ],
@@ -7095,7 +7099,11 @@
           "tokens": {}
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "tokens": {}
+        },
+        {
+          "date": 1796008235,
           "tokens": {}
         }
       ],
@@ -10621,7 +10629,11 @@
           "tokens": {}
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "tokens": {}
+        },
+        {
+          "date": 1796008235,
           "tokens": {}
         }
       ]
@@ -14153,7 +14165,11 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "totalLiquidityUSD": 0
+        },
+        {
+          "date": 1796008235,
           "totalLiquidityUSD": 0
         }
       ],
@@ -17679,7 +17695,11 @@
           "tokens": {}
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "tokens": {}
+        },
+        {
+          "date": 1796008235,
           "tokens": {}
         }
       ],
@@ -21205,7 +21225,11 @@
           "tokens": {}
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "tokens": {}
+        },
+        {
+          "date": 1796008235,
           "tokens": {}
         }
       ]
@@ -25537,8 +25561,12 @@
           "totalLiquidityUSD": 10
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
           "totalLiquidityUSD": 10
+        },
+        {
+          "date": 1796008235,
+          "totalLiquidityUSD": 11
         }
       ],
       "tokensInUsd": [
@@ -47318,9 +47346,15 @@
           }
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
           "tokens": {
-            "PUFETH": 10.87365
+            "PUFETH": 10.9704
+          }
+        },
+        {
+          "date": 1796008235,
+          "tokens": {
+            "PUFETH": 11.05155
           }
         }
       ],
@@ -69101,7 +69135,13 @@
           }
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "tokens": {
+            "PUFETH": 0.00609
+          }
+        },
+        {
+          "date": 1796008235,
           "tokens": {
             "PUFETH": 0.00609
           }
@@ -72799,7 +72839,11 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "totalLiquidityUSD": 0
+        },
+        {
+          "date": 1796008235,
           "totalLiquidityUSD": 0
         }
       ],
@@ -86539,11 +86583,19 @@
           }
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
           "tokens": {
-            "USDE": 0.69173,
-            "CBBTC": 0.00533,
-            "SUSDE": 0.07307
+            "USDE": 0.69178,
+            "CBBTC": 0.0054,
+            "SUSDE": 0.07312
+          }
+        },
+        {
+          "date": 1796008235,
+          "tokens": {
+            "USDE": 0.6918,
+            "CBBTC": 0.00543,
+            "SUSDE": 0.07308
           }
         }
       ],
@@ -100283,7 +100335,15 @@
           }
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "tokens": {
+            "USDE": 0.69192,
+            "CBBTC": 0,
+            "SUSDE": 0.05796
+          }
+        },
+        {
+          "date": 1796008235,
           "tokens": {
             "USDE": 0.69192,
             "CBBTC": 0,
@@ -103983,7 +104043,11 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "totalLiquidityUSD": 0
+        },
+        {
+          "date": 1796008235,
           "totalLiquidityUSD": 0
         }
       ],
@@ -119225,9 +119289,15 @@
           }
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
           "tokens": {
-            "USDC": 0.03025
+            "USDC": 0.03024
+          }
+        },
+        {
+          "date": 1796008235,
+          "tokens": {
+            "USDC": 0.03024
           }
         }
       ],
@@ -134469,7 +134539,13 @@
           }
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "tokens": {
+            "USDC": 0.03026
+          }
+        },
+        {
+          "date": 1796008235,
           "tokens": {
             "USDC": 0.03026
           }
@@ -135619,7 +135695,11 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "totalLiquidityUSD": 0
+        },
+        {
+          "date": 1796008235,
           "totalLiquidityUSD": 0
         }
       ],
@@ -137732,7 +137812,13 @@
           }
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "tokens": {
+            "WHYPE": 1e-05
+          }
+        },
+        {
+          "date": 1796008235,
           "tokens": {
             "WHYPE": 1e-05
           }
@@ -139847,7 +139933,13 @@
           }
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "tokens": {
+            "WHYPE": 0
+          }
+        },
+        {
+          "date": 1796008235,
           "tokens": {
             "WHYPE": 0
           }
@@ -143545,8 +143637,12 @@
           "totalLiquidityUSD": 295165
         },
         {
-          "date": 1795918871,
-          "totalLiquidityUSD": 295193
+          "date": 1795996800,
+          "totalLiquidityUSD": 295128
+        },
+        {
+          "date": 1796008235,
+          "totalLiquidityUSD": 295136
         }
       ],
       "tokensInUsd": [
@@ -158245,11 +158341,19 @@
           }
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
           "tokens": {
-            "USDC": 295185.65203,
-            "OLAS": 3.88218,
-            "SUSDE": 3.69459
+            "USDC": 295121.39352,
+            "OLAS": 3.89102,
+            "SUSDE": 3.69705
+          }
+        },
+        {
+          "date": 1796008235,
+          "tokens": {
+            "USDC": 295128.62452,
+            "OLAS": 3.96499,
+            "SUSDE": 3.69473
           }
         }
       ],
@@ -172949,7 +173053,15 @@
           }
         },
         {
-          "date": 1795918871,
+          "date": 1795996800,
+          "tokens": {
+            "USDC": 295238.50552,
+            "OLAS": 108.95057,
+            "SUSDE": 2.93023
+          }
+        },
+        {
+          "date": 1796008235,
           "tokens": {
             "USDC": 295238.50552,
             "OLAS": 108.95057,
@@ -177285,8 +177397,12 @@
       "totalLiquidityUSD": 295177
     },
     {
-      "date": 1795918871,
-      "totalLiquidityUSD": 295204
+      "date": 1795996800,
+      "totalLiquidityUSD": 295140
+    },
+    {
+      "date": 1796008235,
+      "totalLiquidityUSD": 295148
     }
   ],
   "tokensInUsd": [
@@ -202830,15 +202946,27 @@
       }
     },
     {
-      "date": 1795918871,
+      "date": 1795996800,
       "tokens": {
-        "PUFETH": 10.87365,
-        "USDE": 0.69173,
-        "CBBTC": 0.00533,
-        "SUSDE": 3.76767,
-        "USDC": 295185.68228,
+        "PUFETH": 10.9704,
+        "USDC": 295121.42376,
         "WHYPE": 1e-05,
-        "OLAS": 3.88218
+        "USDE": 0.69178,
+        "CBBTC": 0.0054,
+        "SUSDE": 3.77017,
+        "OLAS": 3.89102
+      }
+    },
+    {
+      "date": 1796008235,
+      "tokens": {
+        "PUFETH": 11.05155,
+        "USDE": 0.6918,
+        "CBBTC": 0.00543,
+        "SUSDE": 3.76782,
+        "USDC": 295128.65477,
+        "WHYPE": 1e-05,
+        "OLAS": 3.96499
       }
     }
   ],
@@ -228383,7 +228511,19 @@
       }
     },
     {
-      "date": 1795918871,
+      "date": 1795996800,
+      "tokens": {
+        "PUFETH": 0.00609,
+        "USDC": 295238.53577,
+        "WHYPE": 0,
+        "USDE": 0.69192,
+        "CBBTC": 0,
+        "SUSDE": 2.98819,
+        "OLAS": 108.95057
+      }
+    },
+    {
+      "date": 1796008235,
       "tokens": {
         "PUFETH": 0.00609,
         "USDE": 0.69192,
@@ -228398,11 +228538,11 @@
   "currentChainTvls": {
     "Mode": 0,
     "Blast": 0,
-    "Ethereum": 10.87365,
-    "Base": 0.77014,
-    "Arbitrum": 0.03025,
+    "Ethereum": 11.05155,
+    "Base": 0.77032,
+    "Arbitrum": 0.03024,
     "Hyperliquid L1": 1e-05,
-    "Optimism": 295193.22881
+    "Optimism": 295136.28424
   },
   "raises": [
     {

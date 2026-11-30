@@ -1,26 +1,26 @@
 ﻿rank,name,ticker,asset_class,total_value_usd,one_month_return,one_year_return,tokenization_types,platforms,networks
-1,NVIDIA (bStocks),NVDAB,Stocks,206377340.04780635,-30.94888501422406,,Onchain Distributed,bStocks,BNB Chain
-2,Securitize Corp.,SECZ,Stocks,183406556.8093825,-9.617918313570485,,Onchain Distributed,Securitize,"Avalanche C-Chain, Solana"
-3,Semicon Bull 3X ETF (bStocks),SOXLB,Stocks,112199853.03088152,-63.82073605065294,,Onchain Distributed,bStocks,BNB Chain
-4,Circle Internet Group (bStocks),CRCLB,Stocks,113949293.7957039,-39.58077960284383,,Onchain Distributed,bStocks,BNB Chain
-5,SpaceX (bStocks),SPCXB,Stocks,106953675.10175565,-10.088841028402207,,Onchain Distributed,bStocks,BNB Chain
-6,Strategy PP Variable xStock,STRCx,Stocks,101449837.69325674,0.38055435431589846,12.77592875679565,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
-7,Invesco QQQ Trust (bStocks),QQQB,Stocks,96904075.63940567,-9.741421143847484,,Onchain Distributed,bStocks,BNB Chain
-8,Alphabet (bStocks),GOOGLB,Stocks,80706162.38829848,-14.230457296150757,,Onchain Distributed,bStocks,BNB Chain
-9,NVIDIA xStock,NVDAx,Stocks,75897809.35953133,-30.94888501422406,-16.37559066934402,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
-10,Micron Technology (bStocks),MUB,Stocks,69321292.24410176,-30.34260734743097,,Onchain Distributed,bStocks,BNB Chain
-11,Strategy (bStocks),MSTRB,Stocks,70765241.30590627,-42.27722772277227,,Onchain Distributed,bStocks,BNB Chain
-12,FGRS,FGRS,Stocks,54317003.03673732,16.856392294220647,,Onchain Distributed,Figure,Provenance
-13,SP500 xStock,SPYx,Stocks,62595139.578511745,-5.205643319521225,7.849421746386542,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
-14,SanDisk (bStocks),SNDKB,Stocks,54605222.09543573,-47.665614174917984,,Onchain Distributed,bStocks,BNB Chain
-15,Circle Internet Group (Ondo Tokenized),CRCLon,Stocks,60866402.453983426,-38.510123872868085,-32.25872410032713,Onchain Distributed,Ondo,"BNB Chain, Ethereum, HyperEVM, Solana"
-16,Tesla xStock,TSLAx,Stocks,56859583.272164546,-1.8308545624110217,-6.2309531623610415,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
-17,iShares Core S&P 500 ETF (Ondo Tokenized),IVVon,Stocks,57065997.58578241,-5.30565540068787,8.010664086305264,Onchain Distributed,Ondo,"BNB Chain, Ethereum, HyperEVM, Solana"
-18,MicroStrategy xStock,MSTRx,Stocks,51834037.499245115,-42.27722772277227,-53.52994762013201,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
-19,SPDR S&P 500 ETF (Ondo Tokenized),SPYon,Stocks,49555952.24357137,-5.041051636180638,8.282633604538269,Onchain Distributed,Ondo,"BNB Chain, Ethereum, HyperEVM, Solana"
-20,SpaceX xStock,SPCXx,Stocks,160202565.36750165,-10.088841028402207,,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
-21,Strategy Stretch Preferred (Ondo Tokenized),STRCon,Stocks,45876242.40179765,0.4199424139988306,9.342251505712905,Onchain Distributed,Ondo,"BNB Chain, Ethereum, Solana"
-22,CRCLx xStock,CRCLx,Stocks,42980782.52993915,-39.58077960284383,-32.14482378854622,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
-23,Intel (bStocks),INTCB,Stocks,41527885.96776091,-38.766801792191174,,Onchain Distributed,bStocks,BNB Chain
-24,Nasdaq xStock,QQQx,Stocks,41410009.04439814,-9.741421143847484,6.321991883204658,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
-25,SK Hynix (bStocks),SKHYB,Stocks,34101569.58253691,-17.79031370390759,,Onchain Distributed,bStocks,BNB Chain
+1,NVIDIA (bStocks),NVDAB,Stocks,204412598.86166358,-30.12814560312004,,Onchain Distributed,bStocks,BNB Chain
+2,Securitize Corp.,SECZ,Stocks,182069774.3253491,-16.492949110974862,,Onchain Distributed,Securitize,"Avalanche C-Chain, Solana"
+3,Semicon Bull 3X ETF (bStocks),SOXLB,Stocks,121264422.95553373,-65.93386120167675,,Onchain Distributed,bStocks,BNB Chain
+4,Circle Internet Group (bStocks),CRCLB,Stocks,116066801.57995562,-39.67690613144045,,Onchain Distributed,bStocks,BNB Chain
+5,SpaceX (bStocks),SPCXB,Stocks,108877179.65787102,-8.014872960132191,,Onchain Distributed,bStocks,BNB Chain
+6,Strategy PP Variable xStock,STRCx,Stocks,104238952.42735155,-0.011003521027375118,13.416812802643596,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
+7,Invesco QQQ Trust (bStocks),QQQB,Stocks,99019649.02324316,-10.283761249155887,,Onchain Distributed,bStocks,BNB Chain
+8,Alphabet (bStocks),GOOGLB,Stocks,84399441.47185527,-15.368278494259624,,Onchain Distributed,bStocks,BNB Chain
+9,NVIDIA xStock,NVDAx,Stocks,75075269.94943397,-30.12814560312004,-14.835389683931933,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
+10,Micron Technology (bStocks),MUB,Stocks,73599459.67086688,-34.20156016394943,,Onchain Distributed,bStocks,BNB Chain
+11,Strategy (bStocks),MSTRB,Stocks,71235992.09920163,-43.772389087902994,,Onchain Distributed,bStocks,BNB Chain
+12,FGRS,FGRS,Stocks,54317003.03673732,14.402057436776673,,Onchain Distributed,Figure,Provenance
+13,SP500 xStock,SPYx,Stocks,63289787.36405623,-5.530907844392408,7.263926853749703,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
+14,Circle Internet Group (Ondo Tokenized),CRCLon,Stocks,62337375.37549217,-38.61001479904418,-38.31111890564712,Onchain Distributed,Ondo,"BNB Chain, Ethereum, HyperEVM, Solana"
+15,Tesla xStock,TSLAx,Stocks,59278637.52272155,-1.0439859482459957,-7.0135062882115795,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
+16,iShares Core S&P 500 ETF (Ondo Tokenized),IVVon,Stocks,57065997.58578241,-5.219872657625024,7.510825016152078,Onchain Distributed,Ondo,"BNB Chain, Ethereum, HyperEVM, Solana"
+17,SanDisk (bStocks),SNDKB,Stocks,48418238.76917735,-51.38848352399323,,Onchain Distributed,bStocks,BNB Chain
+18,MicroStrategy xStock,MSTRx,Stocks,51679065.41810497,-43.772389087902994,-53.93385257929783,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
+19,SPDR S&P 500 ETF (Ondo Tokenized),SPYon,Stocks,49841090.78477079,-5.1511316480324805,7.568980095355693,Onchain Distributed,Ondo,"BNB Chain, Ethereum, HyperEVM, Solana"
+20,SpaceX xStock,SPCXx,Stocks,160202564.16222727,-8.014872960132191,,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
+21,Strategy Stretch Preferred (Ondo Tokenized),STRCon,Stocks,46349504.45973182,-0.5186957844026008,9.345069580099041,Onchain Distributed,Ondo,"BNB Chain, Ethereum, Solana"
+22,CRCLx xStock,CRCLx,Stocks,44118804.03132635,-39.67690613144045,-38.33354184911795,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
+23,Intel (bStocks),INTCB,Stocks,43137395.89365174,-39.91416309012876,,Onchain Distributed,bStocks,BNB Chain
+24,Nasdaq xStock,QQQx,Stocks,42270544.35349485,-10.283761249155887,5.466951883885551,Onchain Distributed,xStocks,"Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana"
+25,SK Hynix (bStocks),SKHYB,Stocks,36507644.70483296,-27.443837279902894,,Onchain Distributed,bStocks,BNB Chain
