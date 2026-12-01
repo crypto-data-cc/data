@@ -2948,8 +2948,12 @@
           "totalLiquidityUSD": 152749271
         },
         {
-          "date": 1796006915,
-          "totalLiquidityUSD": 152715096
+          "date": 1796083200,
+          "totalLiquidityUSD": 153554394
+        },
+        {
+          "date": 1796121659,
+          "totalLiquidityUSD": 155236310
         }
       ],
       "tokensInUsd": [
@@ -7331,6 +7335,12 @@
           "date": 1795996800,
           "tokens": {
             "USDC": 152749271.12103
+          }
+        },
+        {
+          "date": 1796083200,
+          "tokens": {
+            "USDC": 153554394.93551
           }
         }
       ],
@@ -11714,6 +11724,12 @@
           "tokens": {
             "USDC": 152763947.78747
           }
+        },
+        {
+          "date": 1796083200,
+          "tokens": {
+            "USDC": 153585286.29671
+          }
         }
       ]
     }
@@ -14640,8 +14656,12 @@
       "totalLiquidityUSD": 152749271
     },
     {
-      "date": 1796006915,
-      "totalLiquidityUSD": 152715096
+      "date": 1796083200,
+      "totalLiquidityUSD": 153554394
+    },
+    {
+      "date": 1796121659,
+      "totalLiquidityUSD": 155236310
     }
   ],
   "tokensInUsd": [
@@ -19023,6 +19043,12 @@
       "date": 1795996800,
       "tokens": {
         "USDC": 152749271.12103
+      }
+    },
+    {
+      "date": 1796083200,
+      "tokens": {
+        "USDC": 153554394.93551
       }
     }
   ],
@@ -23406,10 +23432,16 @@
       "tokens": {
         "USDC": 152763947.78747
       }
+    },
+    {
+      "date": 1796083200,
+      "tokens": {
+        "USDC": 153585286.29671
+      }
     }
   ],
   "currentChainTvls": {
-    "Hyperliquid L1": 152715096.76925
+    "Hyperliquid L1": 155236310.56089
   },
   "raises": [],
   "hacks": [],
