@@ -1,6 +1,6 @@
 # 代币化美股/ETF 锁仓价值快照
 
-- 生成时间 UTC: 2026-12-02T17:31:57+00:00
+- 生成时间 UTC: 2026-12-03T21:35:52+00:00
 - 数据源: RWA.xyz Tokenized Stocks (https://app.rwa-xyz.com/stocks)
 - 口径: RWA.xyz 的 Total Value。Distributed 指面向链上分发/持有的代币化股票；Represented 指链上记录/表示层。
 - 注意: RWA.xyz 企业 API 需要 key；本脚本使用公开页面内嵌快照。
@@ -9,57 +9,57 @@
 
 | 指标 | 数值 | 变化区间 | 变化 |
 |---|---:|---:|---:|
-| Distributed Value | $4.22B | 30d | 10.47% |
-| Monthly Transfer Volume | $88.68B | 30d | -1.96% |
-| Monthly Active Addresses | 2,017,930 | 30d | -7.81% |
-| Holders | 5,071,373 | 30d | 7.58% |
+| Distributed Value | $3.86B | 30d | -2.95% |
+| Monthly Transfer Volume | $90.48B | 30d | -2.04% |
+| Monthly Active Addresses | 2,052,076 | 30d | -4.98% |
+| Holders | 5,083,277 | 30d | 7.68% |
 
 ## 平台排行
 
 | 排名 | 平台 | 资产数 | 总价值 | 7日变化 | 市占率 |
 |---:|---|---:|---:|---:|---:|
-| 1 | bStocks | 120 | $1.50B | 4.06% | 35.60% |
-| 2 | xStocks | 1503 | $1.02B | 40.75% | 24.07% |
-| 3 | Ondo | 437 | $916.48M | 1.62% | 21.69% |
-| 4 | Securitize | 52 | $220.84M | -14.50% | 5.23% |
-| 5 | Reality | 3241 | $209.68M | 37.32% | 4.96% |
-| 6 | Robinhood | 200 | $150.03M | 2.57% | 3.55% |
-| 7 | Figure | 1 | $61.82M | 19.25% | 1.46% |
-| 8 | Coinbase Global | 423 | $56.51M | 44.47% | 1.34% |
-| 9 | Superstate Opening Bell | 3 | $27.62M | -36.95% | 0.65% |
-| 10 | WisdomTree | 6 | $27.50M | 0.02% | 0.65% |
+| 1 | bStocks | 120 | $1.42B | -9.75% | 36.82% |
+| 2 | Ondo | 437 | $909.06M | -0.54% | 23.52% |
+| 3 | xStocks | 1503 | $749.33M | 2.38% | 19.39% |
+| 4 | Securitize | 52 | $224.03M | -9.45% | 5.80% |
+| 5 | Reality | 3241 | $203.20M | 25.18% | 5.26% |
+| 6 | Robinhood | 200 | $148.99M | 0.53% | 3.85% |
+| 7 | Figure | 1 | $61.57M | 17.11% | 1.59% |
+| 8 | Coinbase Global | 433 | $57.61M | 44.07% | 1.49% |
+| 9 | WisdomTree | 6 | $27.45M | -0.64% | 0.71% |
+| 10 | Superstate Opening Bell | 3 | $26.89M | -40.25% | 0.70% |
 
 ## 网络排行
 
 | 排名 | 网络 | 资产数 | 总价值 | 7日变化 | 市占率 |
 |---:|---|---:|---:|---:|---:|
-| 1 | BNB Chain | 2939 | $1.80B | 4.41% | 42.65% |
-| 2 | Ethereum | 2888 | $767.43M | -0.33% | 18.16% |
-| 3 | Solana | 2005 | $639.95M | 5.21% | 15.15% |
-| 4 | Arbitrum | 5574 | $236.87M | 46.31% | 5.61% |
-| 5 | Avalanche C-Chain | 745 | $169.45M | -13.04% | 4.01% |
-| 6 | Robinhood | 368 | $150.35M | 2.62% | 3.56% |
-| 7 | HyperEVM | 2318 | $95.36M | 1610.19% | 2.26% |
-| 8 | Mantle | 1499 | $88.62M | 1715.63% | 2.10% |
-| 9 | Base | 1371 | $64.57M | 37.34% | 1.53% |
-| 10 | Provenance | 1 | $61.82M | 19.25% | 1.46% |
+| 1 | BNB Chain | 2939 | $1.70B | -8.51% | 44.10% |
+| 2 | Ethereum | 2888 | $745.01M | -3.58% | 19.28% |
+| 3 | Solana | 2005 | $638.08M | 2.78% | 16.51% |
+| 4 | Arbitrum | 5574 | $214.43M | 24.03% | 5.55% |
+| 5 | Avalanche C-Chain | 745 | $172.47M | -7.59% | 4.46% |
+| 6 | Robinhood | 368 | $149.31M | 0.52% | 3.86% |
+| 7 | Base | 1381 | $65.69M | 37.15% | 1.70% |
+| 8 | Provenance | 1 | $61.57M | 17.11% | 1.59% |
+| 9 | Algorand | 1 | $32.89M | -24.38% | 0.85% |
+| 10 | Stellar | 7 | $31.70M | -0.75% | 0.82% |
 
 ## 首页资产排行
 
 | 排名 | 资产 | Ticker | 总价值 | 1月收益 | 平台 | 网络 |
 |---:|---|---|---:|---:|---|---|
-| 1 | DDC Enterprise xStock | DDCx | $782.56M | NA | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
-| 2 | NVIDIA (bStocks) | NVDAB | $201.68M | -23.44% | bStocks | BNB Chain |
-| 3 | Securitize Corp. | SECZ | $175.97M | -11.24% | Securitize | Avalanche C-Chain, Solana |
-| 4 | Semicon Bull 3X ETF (bStocks) | SOXLB | $133.35M | -40.73% | bStocks | BNB Chain |
-| 5 | Circle Internet Group (bStocks) | CRCLB | $117.33M | -31.73% | bStocks | BNB Chain |
-| 6 | SpaceX (bStocks) | SPCXB | $111.28M | 2.06% | bStocks | BNB Chain |
-| 7 | Strategy PP Variable xStock | STRCx | $101.32M | 0.56% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
-| 8 | Invesco QQQ Trust (bStocks) | QQQB | $99.88M | -2.97% | bStocks | BNB Chain |
-| 9 | Micron Technology (bStocks) | MUB | $82.57M | -17.31% | bStocks | BNB Chain |
-| 10 | Alphabet (bStocks) | GOOGLB | $82.84M | 7.20% | bStocks | BNB Chain |
-| 11 | NVIDIA xStock | NVDAx | $77.63M | -23.44% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
-| 12 | Strategy (bStocks) | MSTRB | $73.38M | -34.57% | bStocks | BNB Chain |
-| 13 | SP500 xStock | SPYx | $64.14M | -2.21% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
-| 14 | Circle Internet Group (Ondo Tokenized) | CRCLon | $63.50M | -33.25% | Ondo | BNB Chain, Ethereum, HyperEVM, Solana |
-| 15 | FGRS | FGRS | $62.77M | 27.94% | Figure | Provenance |
+| 1 | NVIDIA (bStocks) | NVDAB | $205.84M | -24.83% | bStocks | BNB Chain |
+| 2 | Securitize Corp. | SECZ | $179.11M | -9.66% | Securitize | Avalanche C-Chain, Solana |
+| 3 | Semicon Bull 3X ETF (bStocks) | SOXLB | $143.99M | -38.24% | bStocks | BNB Chain |
+| 4 | Circle Internet Group (bStocks) | CRCLB | $116.70M | -30.09% | bStocks | BNB Chain |
+| 5 | SpaceX (bStocks) | SPCXB | $110.40M | 2.57% | bStocks | BNB Chain |
+| 6 | Strategy PP Variable xStock | STRCx | $101.85M | 0.55% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
+| 7 | Invesco QQQ Trust (bStocks) | QQQB | $99.28M | -2.18% | bStocks | BNB Chain |
+| 8 | Alphabet (bStocks) | GOOGLB | $83.85M | 4.53% | bStocks | BNB Chain |
+| 9 | NVIDIA xStock | NVDAx | $80.23M | -24.83% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
+| 10 | Micron Technology (bStocks) | MUB | $77.21M | -13.69% | bStocks | BNB Chain |
+| 11 | Strategy (bStocks) | MSTRB | $71.85M | -35.78% | bStocks | BNB Chain |
+| 12 | Circle Internet Group (Ondo Tokenized) | CRCLon | $65.18M | -31.55% | Ondo | BNB Chain, Ethereum, HyperEVM, Solana |
+| 13 | SP500 xStock | SPYx | $64.87M | -1.76% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
+| 14 | iShares Core S&P 500 ETF (Ondo Tokenized) | IVVon | $63.40M | -2.39% | Ondo | BNB Chain, Ethereum, HyperEVM, Solana |
+| 15 | FGRS | FGRS | $50.90M | 26.20% | Figure | Provenance |
