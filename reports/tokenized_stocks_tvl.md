@@ -1,6 +1,6 @@
 # 代币化美股/ETF 锁仓价值快照
 
-- 生成时间 UTC: 2026-12-03T21:35:52+00:00
+- 生成时间 UTC: 2026-12-04T11:07:58+00:00
 - 数据源: RWA.xyz Tokenized Stocks (https://app.rwa-xyz.com/stocks)
 - 口径: RWA.xyz 的 Total Value。Distributed 指面向链上分发/持有的代币化股票；Represented 指链上记录/表示层。
 - 注意: RWA.xyz 企业 API 需要 key；本脚本使用公开页面内嵌快照。
@@ -9,57 +9,57 @@
 
 | 指标 | 数值 | 变化区间 | 变化 |
 |---|---:|---:|---:|
-| Distributed Value | $3.86B | 30d | -2.95% |
-| Monthly Transfer Volume | $90.48B | 30d | -2.04% |
-| Monthly Active Addresses | 2,052,076 | 30d | -4.98% |
-| Holders | 5,083,277 | 30d | 7.68% |
+| Distributed Value | $3.85B | 30d | -4.46% |
+| Monthly Transfer Volume | $91.70B | 30d | -3.53% |
+| Monthly Active Addresses | 2,070,513 | 30d | -3.79% |
+| Holders | 5,094,020 | 30d | 7.66% |
 
 ## 平台排行
 
 | 排名 | 平台 | 资产数 | 总价值 | 7日变化 | 市占率 |
 |---:|---|---:|---:|---:|---:|
-| 1 | bStocks | 120 | $1.42B | -9.75% | 36.82% |
-| 2 | Ondo | 437 | $909.06M | -0.54% | 23.52% |
-| 3 | xStocks | 1503 | $749.33M | 2.38% | 19.39% |
-| 4 | Securitize | 52 | $224.03M | -9.45% | 5.80% |
-| 5 | Reality | 3241 | $203.20M | 25.18% | 5.26% |
-| 6 | Robinhood | 200 | $148.99M | 0.53% | 3.85% |
-| 7 | Figure | 1 | $61.57M | 17.11% | 1.59% |
-| 8 | Coinbase Global | 433 | $57.61M | 44.07% | 1.49% |
-| 9 | WisdomTree | 6 | $27.45M | -0.64% | 0.71% |
-| 10 | Superstate Opening Bell | 3 | $26.89M | -40.25% | 0.70% |
+| 1 | bStocks | 120 | $1.41B | -12.30% | 36.55% |
+| 2 | Ondo | 437 | $923.55M | 0.23% | 24.02% |
+| 3 | xStocks | 1503 | $737.30M | 2.44% | 19.18% |
+| 4 | Securitize | 52 | $224.67M | -14.03% | 5.84% |
+| 5 | Reality | 3241 | $204.26M | 24.99% | 5.31% |
+| 6 | Robinhood | 200 | $147.59M | -1.10% | 3.84% |
+| 7 | Figure | 1 | $58.35M | 6.54% | 1.52% |
+| 8 | Coinbase Global | 466 | $57.51M | 42.84% | 1.50% |
+| 9 | WisdomTree | 6 | $27.52M | -1.83% | 0.72% |
+| 10 | Superstate Opening Bell | 3 | $26.15M | -44.36% | 0.68% |
 
 ## 网络排行
 
 | 排名 | 网络 | 资产数 | 总价值 | 7日变化 | 市占率 |
 |---:|---|---:|---:|---:|---:|
-| 1 | BNB Chain | 2939 | $1.70B | -8.51% | 44.10% |
-| 2 | Ethereum | 2888 | $745.01M | -3.58% | 19.28% |
-| 3 | Solana | 2005 | $638.08M | 2.78% | 16.51% |
-| 4 | Arbitrum | 5574 | $214.43M | 24.03% | 5.55% |
-| 5 | Avalanche C-Chain | 745 | $172.47M | -7.59% | 4.46% |
-| 6 | Robinhood | 368 | $149.31M | 0.52% | 3.86% |
-| 7 | Base | 1381 | $65.69M | 37.15% | 1.70% |
-| 8 | Provenance | 1 | $61.57M | 17.11% | 1.59% |
-| 9 | Algorand | 1 | $32.89M | -24.38% | 0.85% |
-| 10 | Stellar | 7 | $31.70M | -0.75% | 0.82% |
+| 1 | BNB Chain | 2939 | $1.69B | -10.42% | 43.98% |
+| 2 | Ethereum | 2888 | $749.82M | -3.56% | 19.50% |
+| 3 | Solana | 2005 | $623.60M | 1.53% | 16.22% |
+| 4 | Arbitrum | 5574 | $215.07M | 23.35% | 5.59% |
+| 5 | Avalanche C-Chain | 745 | $179.00M | -10.98% | 4.66% |
+| 6 | Robinhood | 368 | $147.91M | -1.11% | 3.85% |
+| 7 | Base | 1414 | $65.46M | 35.86% | 1.70% |
+| 8 | Provenance | 1 | $58.35M | 6.54% | 1.52% |
+| 9 | Algorand | 1 | $32.89M | -21.79% | 0.86% |
+| 10 | Stellar | 7 | $31.74M | -1.94% | 0.83% |
 
 ## 首页资产排行
 
 | 排名 | 资产 | Ticker | 总价值 | 1月收益 | 平台 | 网络 |
 |---:|---|---|---:|---:|---|---|
-| 1 | NVIDIA (bStocks) | NVDAB | $205.84M | -24.83% | bStocks | BNB Chain |
-| 2 | Securitize Corp. | SECZ | $179.11M | -9.66% | Securitize | Avalanche C-Chain, Solana |
-| 3 | Semicon Bull 3X ETF (bStocks) | SOXLB | $143.99M | -38.24% | bStocks | BNB Chain |
-| 4 | Circle Internet Group (bStocks) | CRCLB | $116.70M | -30.09% | bStocks | BNB Chain |
-| 5 | SpaceX (bStocks) | SPCXB | $110.40M | 2.57% | bStocks | BNB Chain |
-| 6 | Strategy PP Variable xStock | STRCx | $101.85M | 0.55% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
-| 7 | Invesco QQQ Trust (bStocks) | QQQB | $99.28M | -2.18% | bStocks | BNB Chain |
-| 8 | Alphabet (bStocks) | GOOGLB | $83.85M | 4.53% | bStocks | BNB Chain |
-| 9 | NVIDIA xStock | NVDAx | $80.23M | -24.83% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
-| 10 | Micron Technology (bStocks) | MUB | $77.21M | -13.69% | bStocks | BNB Chain |
-| 11 | Strategy (bStocks) | MSTRB | $71.85M | -35.78% | bStocks | BNB Chain |
-| 12 | Circle Internet Group (Ondo Tokenized) | CRCLon | $65.18M | -31.55% | Ondo | BNB Chain, Ethereum, HyperEVM, Solana |
-| 13 | SP500 xStock | SPYx | $64.87M | -1.76% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
-| 14 | iShares Core S&P 500 ETF (Ondo Tokenized) | IVVon | $63.40M | -2.39% | Ondo | BNB Chain, Ethereum, HyperEVM, Solana |
-| 15 | FGRS | FGRS | $50.90M | 26.20% | Figure | Provenance |
+| 1 | Securitize Corp. | SECZ | $179.81M | -2.07% | Securitize | Avalanche C-Chain, Solana |
+| 2 | NVIDIA (bStocks) | NVDAB | $174.35M | -27.07% | bStocks | BNB Chain |
+| 3 | Semicon Bull 3X ETF (bStocks) | SOXLB | $130.02M | -34.87% | bStocks | BNB Chain |
+| 4 | Circle Internet Group (bStocks) | CRCLB | $120.51M | -39.36% | bStocks | BNB Chain |
+| 5 | SpaceX (bStocks) | SPCXB | $107.71M | -1.82% | bStocks | BNB Chain |
+| 6 | Strategy PP Variable xStock | STRCx | $106.03M | -5.02% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
+| 7 | Invesco QQQ Trust (bStocks) | QQQB | $97.87M | -1.91% | bStocks | BNB Chain |
+| 8 | Alphabet (bStocks) | GOOGLB | $80.61M | 4.17% | bStocks | BNB Chain |
+| 9 | NVIDIA xStock | NVDAx | $77.45M | -27.07% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
+| 10 | Micron Technology (bStocks) | MUB | $64.27M | -10.99% | bStocks | BNB Chain |
+| 11 | SP500 xStock | SPYx | $64.92M | -2.01% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |
+| 12 | Strategy (bStocks) | MSTRB | $74.98M | -47.68% | bStocks | BNB Chain |
+| 13 | iShares Core S&P 500 ETF (Ondo Tokenized) | IVVon | $63.35M | -2.25% | Ondo | BNB Chain, Ethereum, HyperEVM, Solana |
+| 14 | Circle Internet Group (Ondo Tokenized) | CRCLon | $67.31M | -38.59% | Ondo | BNB Chain, Ethereum, HyperEVM, Solana |
+| 15 | Tesla xStock | TSLAx | $59.88M | 6.59% | xStocks | Arbitrum, BNB Chain, Ethereum, HyperEVM, Ink, Mantle, Monad, Optimism, Solana |

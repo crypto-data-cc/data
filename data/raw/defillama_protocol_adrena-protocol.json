@@ -3057,8 +3057,12 @@
           "totalLiquidityUSD": 42992
         },
         {
-          "date": 1796326295,
-          "totalLiquidityUSD": 42882
+          "date": 1796342400,
+          "totalLiquidityUSD": 42916
+        },
+        {
+          "date": 1796375147,
+          "totalLiquidityUSD": 42851
         }
       ],
       "tokensInUsd": [
@@ -13221,18 +13225,33 @@
           }
         },
         {
-          "date": 1796326295,
+          "date": 1796342400,
           "tokens": {
-            "CONAN": 0.00848,
-            "JITOSOL": 488.02036,
-            "LADYBUG": 0.48638,
-            "USDC": 41755.04952,
-            "WBTC": 609.40808,
-            "SACHI": 0.05449,
-            "67COIN": 0.01401,
-            "DOODLES": 12.34854,
-            "BONK": 16.85527,
-            "$PM": 0.18615
+            "JITOSOL": 500.54322,
+            "USDC": 41760.46313,
+            "WBTC": 625.2998,
+            "BONK": 17.07728,
+            "CONAN": 0.0085,
+            "LADYBUG": 0.48591,
+            "SACHI": 0.05128,
+            "67COIN": 0.01407,
+            "DOODLES": 12.4548,
+            "$PM": 0.18937
+          }
+        },
+        {
+          "date": 1796375147,
+          "tokens": {
+            "CONAN": 0.00814,
+            "JITOSOL": 485.05814,
+            "LADYBUG": 0.47668,
+            "USDC": 41742.29218,
+            "WBTC": 594.75621,
+            "SACHI": 0.05105,
+            "DOODLES": 12.36436,
+            "BONK": 16.5224,
+            "$PM": 0.18937,
+            "67COIN": 0.01358
           }
         }
       ],
@@ -23396,7 +23415,22 @@
           }
         },
         {
-          "date": 1796326295,
+          "date": 1796342400,
+          "tokens": {
+            "JITOSOL": 5.53751,
+            "USDC": 41761.38138,
+            "WBTC": 0.01173,
+            "BONK": 8291807.99051,
+            "CONAN": 59,
+            "LADYBUG": 11000,
+            "SACHI": 2000,
+            "67COIN": 670,
+            "DOODLES": 9996,
+            "$PM": 500
+          }
+        },
+        {
+          "date": 1796375147,
           "tokens": {
             "CONAN": 59,
             "JITOSOL": 5.53751,
@@ -23404,10 +23438,10 @@
             "USDC": 41761.38138,
             "WBTC": 0.01173,
             "SACHI": 2000,
-            "67COIN": 670,
             "DOODLES": 9996,
             "BONK": 8291807.99051,
-            "$PM": 500
+            "$PM": 500,
+            "67COIN": 670
           }
         }
       ]
@@ -26419,7 +26453,11 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1796326295,
+          "date": 1796342400,
+          "totalLiquidityUSD": 0
+        },
+        {
+          "date": 1796375147,
           "totalLiquidityUSD": 0
         }
       ],
@@ -30727,7 +30765,11 @@
           "tokens": {}
         },
         {
-          "date": 1796326295,
+          "date": 1796342400,
+          "tokens": {}
+        },
+        {
+          "date": 1796375147,
           "tokens": {}
         }
       ],
@@ -35035,7 +35077,11 @@
           "tokens": {}
         },
         {
-          "date": 1796326295,
+          "date": 1796342400,
+          "tokens": {}
+        },
+        {
+          "date": 1796375147,
           "tokens": {}
         }
       ]
@@ -38047,7 +38093,11 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1796326295,
+          "date": 1796342400,
+          "totalLiquidityUSD": 0
+        },
+        {
+          "date": 1796375147,
           "totalLiquidityUSD": 0
         }
       ],
@@ -42355,7 +42405,11 @@
           "tokens": {}
         },
         {
-          "date": 1796326295,
+          "date": 1796342400,
+          "tokens": {}
+        },
+        {
+          "date": 1796375147,
           "tokens": {}
         }
       ],
@@ -46663,7 +46717,11 @@
           "tokens": {}
         },
         {
-          "date": 1796326295,
+          "date": 1796342400,
+          "tokens": {}
+        },
+        {
+          "date": 1796375147,
           "tokens": {}
         }
       ]
@@ -49675,8 +49733,12 @@
       "totalLiquidityUSD": 42992
     },
     {
-      "date": 1796326295,
-      "totalLiquidityUSD": 42882
+      "date": 1796342400,
+      "totalLiquidityUSD": 42916
+    },
+    {
+      "date": 1796375147,
+      "totalLiquidityUSD": 42851
     }
   ],
   "tokensInUsd": [
@@ -59839,18 +59901,33 @@
       }
     },
     {
-      "date": 1796326295,
+      "date": 1796342400,
       "tokens": {
-        "CONAN": 0.00848,
-        "JITOSOL": 488.02036,
-        "LADYBUG": 0.48638,
-        "USDC": 41755.04952,
-        "WBTC": 609.40808,
-        "SACHI": 0.05449,
-        "67COIN": 0.01401,
-        "DOODLES": 12.34854,
-        "BONK": 16.85527,
-        "$PM": 0.18615
+        "JITOSOL": 500.54322,
+        "USDC": 41760.46313,
+        "WBTC": 625.2998,
+        "BONK": 17.07728,
+        "CONAN": 0.0085,
+        "LADYBUG": 0.48591,
+        "SACHI": 0.05128,
+        "67COIN": 0.01407,
+        "DOODLES": 12.4548,
+        "$PM": 0.18937
+      }
+    },
+    {
+      "date": 1796375147,
+      "tokens": {
+        "CONAN": 0.00814,
+        "JITOSOL": 485.05814,
+        "LADYBUG": 0.47668,
+        "USDC": 41742.29218,
+        "WBTC": 594.75621,
+        "SACHI": 0.05105,
+        "DOODLES": 12.36436,
+        "BONK": 16.5224,
+        "$PM": 0.18937,
+        "67COIN": 0.01358
       }
     }
   ],
@@ -70014,7 +70091,22 @@
       }
     },
     {
-      "date": 1796326295,
+      "date": 1796342400,
+      "tokens": {
+        "JITOSOL": 5.53751,
+        "USDC": 41761.38138,
+        "WBTC": 0.01173,
+        "BONK": 8291807.99051,
+        "CONAN": 59,
+        "LADYBUG": 11000,
+        "SACHI": 2000,
+        "67COIN": 670,
+        "DOODLES": 9996,
+        "$PM": 500
+      }
+    },
+    {
+      "date": 1796375147,
       "tokens": {
         "CONAN": 59,
         "JITOSOL": 5.53751,
@@ -70022,15 +70114,15 @@
         "USDC": 41761.38138,
         "WBTC": 0.01173,
         "SACHI": 2000,
-        "67COIN": 670,
         "DOODLES": 9996,
         "BONK": 8291807.99051,
-        "$PM": 500
+        "$PM": 500,
+        "67COIN": 670
       }
     }
   ],
   "currentChainTvls": {
-    "Solana": 42882.43128,
+    "Solana": 42851.7321,
     "Solana-staking": 0,
     "staking": 0
   },
