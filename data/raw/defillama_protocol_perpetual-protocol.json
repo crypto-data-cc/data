@@ -7320,8 +7320,12 @@
           "totalLiquidityUSD": 8774
         },
         {
-          "date": 1796436419,
-          "totalLiquidityUSD": 8776
+          "date": 1796515200,
+          "totalLiquidityUSD": 8923
+        },
+        {
+          "date": 1796517959,
+          "totalLiquidityUSD": 8923
         }
       ],
       "tokensInUsd": [
@@ -18240,9 +18244,15 @@
           }
         },
         {
-          "date": 1796436419,
+          "date": 1796515200,
           "tokens": {
-            "PERP": 8776.50069
+            "PERP": 8923.93415
+          }
+        },
+        {
+          "date": 1796517959,
+          "tokens": {
+            "PERP": 8923.93415
           }
         }
       ],
@@ -29162,7 +29172,13 @@
           }
         },
         {
-          "date": 1796436419,
+          "date": 1796515200,
+          "tokens": {
+            "PERP": 736890.86149
+          }
+        },
+        {
+          "date": 1796517959,
           "tokens": {
             "PERP": 736890.86149
           }
@@ -36428,8 +36444,12 @@
           "totalLiquidityUSD": 416404
         },
         {
-          "date": 1796436419,
-          "totalLiquidityUSD": 415416
+          "date": 1796515200,
+          "totalLiquidityUSD": 415001
+        },
+        {
+          "date": 1796517959,
+          "totalLiquidityUSD": 415001
         }
       ],
       "tokensInUsd": [
@@ -52546,12 +52566,22 @@
           }
         },
         {
-          "date": 1796436419,
+          "date": 1796515200,
           "tokens": {
-            "USDC": 375664.15617,
-            "USDT": 17592.33714,
-            "OP": 251.26934,
-            "WETH": 21908.25832,
+            "USDC": 375732.63433,
+            "USDT": 17597.40721,
+            "OP": 264.95827,
+            "WETH": 21406.0395,
+            "FRAX": 0.06758
+          }
+        },
+        {
+          "date": 1796517959,
+          "tokens": {
+            "USDC": 375732.63433,
+            "USDT": 17597.40721,
+            "OP": 264.95827,
+            "WETH": 21406.0395,
             "FRAX": 0.06758
           }
         }
@@ -68670,7 +68700,17 @@
           }
         },
         {
-          "date": 1796436419,
+          "date": 1796515200,
+          "tokens": {
+            "USDC": 375889.93245,
+            "USDT": 17612.24113,
+            "OP": 4271.67946,
+            "WETH": 16.02489,
+            "FRAX": 0.06805
+          }
+        },
+        {
+          "date": 1796517959,
           "tokens": {
             "USDC": 375889.93245,
             "USDT": 17612.24113,
@@ -73764,8 +73804,12 @@
           "totalLiquidityUSD": 2597
         },
         {
-          "date": 1796436419,
-          "totalLiquidityUSD": 2597
+          "date": 1796515200,
+          "totalLiquidityUSD": 2641
+        },
+        {
+          "date": 1796517959,
+          "totalLiquidityUSD": 2641
         }
       ],
       "tokensInUsd": [
@@ -81390,9 +81434,15 @@
           }
         },
         {
-          "date": 1796436419,
+          "date": 1796515200,
           "tokens": {
-            "PERP": 2597.61637
+            "PERP": 2641.25284
+          }
+        },
+        {
+          "date": 1796517959,
+          "tokens": {
+            "PERP": 2641.25284
           }
         }
       ],
@@ -89018,7 +89068,13 @@
           }
         },
         {
-          "date": 1796436419,
+          "date": 1796515200,
+          "tokens": {
+            "PERP": 218100.5653
+          }
+        },
+        {
+          "date": 1796517959,
           "tokens": {
             "PERP": 218100.5653
           }
@@ -96976,8 +97032,12 @@
           "totalLiquidityUSD": 11371
         },
         {
-          "date": 1796436419,
-          "totalLiquidityUSD": 11374
+          "date": 1796515200,
+          "totalLiquidityUSD": 11565
+        },
+        {
+          "date": 1796517959,
+          "totalLiquidityUSD": 11565
         }
       ],
       "tokensInUsd": [
@@ -108904,9 +108964,15 @@
           }
         },
         {
-          "date": 1796436419,
+          "date": 1796515200,
           "tokens": {
-            "PERP": 11374.11706
+            "PERP": 11565.18699
+          }
+        },
+        {
+          "date": 1796517959,
+          "tokens": {
+            "PERP": 11565.18699
           }
         }
       ],
@@ -120834,7 +120900,13 @@
           }
         },
         {
-          "date": 1796436419,
+          "date": 1796515200,
+          "tokens": {
+            "PERP": 954991.42678
+          }
+        },
+        {
+          "date": 1796517959,
           "tokens": {
             "PERP": 954991.42678
           }
@@ -128848,8 +128920,12 @@
       "totalLiquidityUSD": 416404
     },
     {
-      "date": 1796436419,
-      "totalLiquidityUSD": 415416
+      "date": 1796515200,
+      "totalLiquidityUSD": 415001
+    },
+    {
+      "date": 1796517959,
+      "totalLiquidityUSD": 415001
     }
   ],
   "tokensInUsd": [
@@ -146088,12 +146164,22 @@
       }
     },
     {
-      "date": 1796436419,
+      "date": 1796515200,
       "tokens": {
-        "USDC": 375664.15617,
-        "USDT": 17592.33714,
-        "OP": 251.26934,
-        "WETH": 21908.25832,
+        "USDC": 375732.63433,
+        "USDT": 17597.40721,
+        "OP": 264.95827,
+        "WETH": 21406.0395,
+        "FRAX": 0.06758
+      }
+    },
+    {
+      "date": 1796517959,
+      "tokens": {
+        "USDC": 375732.63433,
+        "USDT": 17597.40721,
+        "OP": 264.95827,
+        "WETH": 21406.0395,
         "FRAX": 0.06758
       }
     }
@@ -163334,7 +163420,17 @@
       }
     },
     {
-      "date": 1796436419,
+      "date": 1796515200,
+      "tokens": {
+        "USDC": 375889.93245,
+        "USDT": 17612.24113,
+        "OP": 4271.67946,
+        "WETH": 16.02489,
+        "FRAX": 0.06805
+      }
+    },
+    {
+      "date": 1796517959,
       "tokens": {
         "USDC": 375889.93245,
         "USDT": 17612.24113,
@@ -163345,13 +163441,13 @@
     }
   ],
   "currentChainTvls": {
-    "Ethereum-staking": 8776.50069,
-    "Optimism": 415416.08855,
-    "Optimism-staking": 2597.61637,
-    "staking": 11374.11706
+    "Ethereum-staking": 8923.93415,
+    "Optimism": 415001.1069,
+    "Optimism-staking": 2641.25284,
+    "staking": 11565.18699
   },
   "raises": [],
   "hacks": [],
-  "mcap": 1613753.0910457724,
+  "mcap": 1600417.345864673,
   "treasuryCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/treasury/perpetual-protocol.js"
 }

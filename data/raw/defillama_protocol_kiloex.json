@@ -3687,7 +3687,7 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "totalLiquidityUSD": 0
         }
       ],
@@ -9133,7 +9133,7 @@
           "tokens": {}
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {}
         }
       ],
@@ -14579,7 +14579,7 @@
           "tokens": {}
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {}
         }
       ]
@@ -17923,7 +17923,7 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "totalLiquidityUSD": 0
         }
       ],
@@ -24125,7 +24125,7 @@
           "tokens": {}
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {}
         }
       ],
@@ -30327,7 +30327,7 @@
           "tokens": {}
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {}
         }
       ]
@@ -34851,7 +34851,7 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "totalLiquidityUSD": 0
         }
       ],
@@ -44209,7 +44209,7 @@
           }
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {
             "USDC": 0.0026
           }
@@ -53569,7 +53569,7 @@
           }
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {
             "USDC": 0.0026
           }
@@ -58463,8 +58463,8 @@
           "totalLiquidityUSD": 451590
         },
         {
-          "date": 1796436275,
-          "totalLiquidityUSD": 447662
+          "date": 1796519795,
+          "totalLiquidityUSD": 457152
         }
       ],
       "tokensInUsd": [
@@ -75152,20 +75152,20 @@
           }
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {
-            "USDT": 183989.04774,
-            "FDUSD": 111.76983,
-            "WBNB": 187956.25669,
-            "DOGE": 163.58642,
-            "BTCB": 13.10454,
-            "USDC": 7838.86754,
-            "STONE": 14391.76244,
-            "SLISBNB": 30.22081,
-            "LISUSD": 55.42372,
-            "SOLVBTC": 1338.45168,
+            "USDT": 193719.17042,
+            "FDUSD": 112.11669,
+            "STONE": 13647.47041,
+            "WBNB": 189789.49138,
+            "DOGE": 163.01454,
+            "BTCB": 12.91769,
+            "USDC": 7840.13374,
+            "SLISBNB": 30.45451,
+            "LISUSD": 55.4382,
+            "SOLVBTC": 1327.58415,
             "REX": 5e-05,
-            "KILO": 51773.84039
+            "KILO": 50454.93076
           }
         }
       ],
@@ -91854,20 +91854,20 @@
           }
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {
-            "USDT": 184193.7669,
+            "USDT": 193882.0579,
             "FDUSD": 113.0171,
+            "STONE": 9.6342,
             "WBNB": 446.0254,
             "DOGE": 3649.8662,
             "BTCB": 0.0003,
             "USDC": 7843.7301,
-            "STONE": 9.6342,
             "SLISBNB": 0.0691,
             "LISUSD": 55.5389,
             "SOLVBTC": 0.0309,
             "REX": 5.31912,
-            "KILO": 31322997.52896
+            "KILO": 31322997.21395
           }
         }
       ]
@@ -96391,8 +96391,8 @@
           "totalLiquidityUSD": 356836
         },
         {
-          "date": 1796436275,
-          "totalLiquidityUSD": 356732
+          "date": 1796519795,
+          "totalLiquidityUSD": 356616
         }
       ],
       "tokensInUsd": [
@@ -105991,12 +105991,12 @@
           }
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {
-            "USDT": 285305.85261,
-            "FDUSD": 70517.01728,
-            "WBNB": 800.23115,
-            "ETH": 109.05849
+            "USDT": 284946.44966,
+            "FDUSD": 70754.05399,
+            "ETH": 103.24589,
+            "WBNB": 812.26465
           }
         }
       ],
@@ -115596,12 +115596,12 @@
           }
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {
-            "USDT": 285708.70188,
+            "USDT": 285283.08369,
             "FDUSD": 71308.634,
-            "WBNB": 1.8897,
-            "ETH": 0.0774
+            "ETH": 0.0774,
+            "WBNB": 1.8897
           }
         }
       ]
@@ -118673,8 +118673,8 @@
           "totalLiquidityUSD": 317138
         },
         {
-          "date": 1796436275,
-          "totalLiquidityUSD": 303251
+          "date": 1796519795,
+          "totalLiquidityUSD": 316162
         }
       ],
       "tokensInUsd": [
@@ -127341,13 +127341,13 @@
           }
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {
-            "USDC": 286515.35489,
-            "SOLVBTC": 667.06006,
-            "CBBTC": 6596.49346,
-            "WEETH": 3462.70897,
-            "WSTETH": 6009.52776
+            "USDC": 299699.84183,
+            "SOLVBTC": 661.64388,
+            "CBBTC": 6565.79386,
+            "WEETH": 3367.25989,
+            "WSTETH": 5868.2957
           }
         }
       ],
@@ -136015,9 +136015,9 @@
           }
         },
         {
-          "date": 1796436275,
+          "date": 1796519795,
           "tokens": {
-            "USDC": 286558.87889,
+            "USDC": 299754.14155,
             "SOLVBTC": 0.0154,
             "CBBTC": 0.153,
             "WEETH": 2.2895,
@@ -140913,8 +140913,8 @@
       "totalLiquidityUSD": 1125566
     },
     {
-      "date": 1796436275,
-      "totalLiquidityUSD": 1107645
+      "date": 1796519795,
+      "totalLiquidityUSD": 1129931
     }
   ],
   "tokensInUsd": [
@@ -164493,24 +164493,24 @@
       }
     },
     {
-      "date": 1796436275,
+      "date": 1796519795,
       "tokens": {
-        "USDC": 294354.22504,
-        "USDT": 469294.90035,
-        "FDUSD": 70628.78711,
-        "WBNB": 188756.48783,
-        "DOGE": 163.58642,
-        "BTCB": 13.10454,
-        "STONE": 14391.76244,
-        "SLISBNB": 30.22081,
-        "LISUSD": 55.42372,
-        "SOLVBTC": 2005.51174,
+        "USDC": 307539.97817,
+        "USDT": 478665.62007,
+        "FDUSD": 70866.17068,
+        "STONE": 13647.47041,
+        "WBNB": 190601.75603,
+        "DOGE": 163.01454,
+        "BTCB": 12.91769,
+        "SLISBNB": 30.45451,
+        "LISUSD": 55.4382,
+        "SOLVBTC": 1989.22804,
         "REX": 5e-05,
-        "KILO": 51773.84039,
-        "ETH": 109.05849,
-        "CBBTC": 6596.49346,
-        "WEETH": 3462.70897,
-        "WSTETH": 6009.52776
+        "KILO": 50454.93076,
+        "ETH": 103.24589,
+        "CBBTC": 6565.79386,
+        "WEETH": 3367.25989,
+        "WSTETH": 5868.2957
       }
     }
   ],
@@ -188090,20 +188090,20 @@
       }
     },
     {
-      "date": 1796436275,
+      "date": 1796519795,
       "tokens": {
-        "USDC": 294402.61159,
-        "USDT": 469902.46878,
+        "USDC": 307597.87426,
+        "USDT": 479165.14159,
         "FDUSD": 71421.6511,
+        "STONE": 9.6342,
         "WBNB": 447.9151,
         "DOGE": 3649.8662,
         "BTCB": 0.0003,
-        "STONE": 9.6342,
         "SLISBNB": 0.0691,
         "LISUSD": 55.5389,
         "SOLVBTC": 0.0463,
         "REX": 5.31912,
-        "KILO": 31322997.52896,
+        "KILO": 31322997.21395,
         "ETH": 0.0774,
         "CBBTC": 0.153,
         "WEETH": 2.2895,
@@ -188115,9 +188115,9 @@
     "Taiko": 0,
     "BSquared": 0,
     "Manta": 0.0026,
-    "Binance": 447662.33184,
-    "Op_Bnb": 356732.15953,
-    "Base": 303251.14514
+    "Binance": 457152.72256,
+    "Op_Bnb": 356616.01419,
+    "Base": 316162.83516
   },
   "raises": [
     {
@@ -188178,5 +188178,5 @@
       "description": "On April 14, 2025, at 18:53 UTC, KiloEx was exploited for $7.5M via ETH/USD price oracle manipulation across Base, BSC, and opBNB. The attacker opened positions at artificially low prices and closed at real high prices without the oracle system validating feed freshness or enforcing rate limits."
     }
   ],
-  "mcap": 350975.1017691798
+  "mcap": 341223.891929301
 }
