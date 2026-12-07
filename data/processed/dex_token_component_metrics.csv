@@ -1,113 +1,113 @@
 ﻿token,metric,protocol,slug,total_30d_usd,previous_30d_usd,change_30d
-ZRX,volume,0x,0x,646911662.0,554051059.0,0.1676029699638206
-AERO,volume,Aerodrome V1,aerodrome-v1,101905773.0,205382950.0,-0.503825546375685
-AERO,volume,Aerodrome Slipstream,aerodrome-slipstream,3066023117.0,10103913039.0,-0.6965509199093969
-AERO,fees,Aerodrome V1,aerodrome-v1,325775.0,1066278.0,-0.6944746116866333
-AERO,fees,Aerodrome Slipstream,aerodrome-slipstream,806303.0,5583983.0,-0.8556043240102987
-AERO,holders_revenue,Aerodrome V1,aerodrome-v1,0.0,691511.0,-1.0
-AERO,holders_revenue,Aerodrome Slipstream,aerodrome-slipstream,0.0,3212064.0,-1.0
-GMGN,volume,GMGN,gmgn,496118811.0,1121823166.0,-0.5577566714289086
-UNI,volume,Uniswap V1,uniswap-v1,1494729.0,2508779.0,-0.4042006091409407
-UNI,volume,Uniswap V2,uniswap-v2,482904157.0,680284920.0,-0.2901442574972851
-UNI,volume,Uniswap V3,uniswap-v3,34543251549.0,33335210804.0,0.036239181210008825
-UNI,volume,Uniswap V4,uniswap-v4,27056664438.0,31511085400.0,-0.14136044206208143
-UNI,volume,Uniswap Auctions,uniswap-auctions,6276.91,142232.73,-0.9558687371043219
+ZRX,volume,0x,0x,641665501.0,529459736.0,0.21192501973370076
+AERO,volume,Aerodrome V1,aerodrome-v1,100998009.0,199760169.0,-0.4944036666288563
+AERO,volume,Aerodrome Slipstream,aerodrome-slipstream,2985441946.0,9622098701.0,-0.6897306877875062
+AERO,fees,Aerodrome V1,aerodrome-v1,337455.0,892676.0,-0.6219737060254784
+AERO,fees,Aerodrome Slipstream,aerodrome-slipstream,779160.0,5267043.0,-0.8520687983751034
+AERO,holders_revenue,Aerodrome V1,aerodrome-v1,0.0,525825.0,-1.0
+AERO,holders_revenue,Aerodrome Slipstream,aerodrome-slipstream,0.0,2970685.0,-1.0
+GMGN,volume,GMGN,gmgn,485787121.0,1082608923.0,-0.5512810668012571
+UNI,volume,Uniswap V1,uniswap-v1,1520434.0,2483098.0,-0.387686672052412
+UNI,volume,Uniswap V2,uniswap-v2,490907165.0,666776611.0,-0.26376067051338126
+UNI,volume,Uniswap V3,uniswap-v3,34621160760.0,33072125449.0,0.04683809371093318
+UNI,volume,Uniswap V4,uniswap-v4,26676577926.0,31139644822.0,-0.14332427108631843
+UNI,volume,Uniswap Auctions,uniswap-auctions,14340.91,142232.73,-0.899172925950307
 UNI,volume,Base Uniswap v4 Zero-Slippage Atomic RFQ Hook,base-uniswap-v4-zero-slippage-atomic-rfq-hook,0.0,2037.48,-1.0
-UNI,fees,Uniswap V1,uniswap-v1,4424.3099999999995,7532.110000000001,-0.41260682597572274
-UNI,fees,Uniswap V2,uniswap-v2,1532872.0,2054345.0,-0.253839058191297
-UNI,fees,Uniswap V3,uniswap-v3,33061443.0,35918844.0,-0.07955158579156946
-UNI,fees,Uniswap V4,uniswap-v4,24473505.0,45131207.0,-0.4577254492661807
+UNI,fees,Uniswap V1,uniswap-v1,4501.879999999999,7454.540000000002,-0.3960888264064586
+UNI,fees,Uniswap V2,uniswap-v2,1471339.0,2013200.0,-0.26915408305185773
+UNI,fees,Uniswap V3,uniswap-v3,33380474.0,35659009.0,-0.06389787781258868
+UNI,fees,Uniswap V4,uniswap-v4,23975310.0,43715476.0,-0.45156012941503826
 UNI,holders_revenue,Uniswap V1,uniswap-v1,0.0,0.0,
-UNI,holders_revenue,Uniswap V2,uniswap-v2,378360.0,543841.0,-0.3042819500552551
-UNI,holders_revenue,Uniswap V3,uniswap-v3,5993207.0,6058534.0,-0.010782641477294672
-UNI,holders_revenue,Uniswap V4,uniswap-v4,1146136.0,1800094.0,-0.36329102813519737
-CRV,volume,Curve DEX,curve-dex,4635093962.0,3915287646.0,0.18384506607972476
-CRV,volume,Curve LlamaLend,curve-llamalend,20805890.0,2258645.0,8.211668943105268
+UNI,holders_revenue,Uniswap V2,uniswap-v2,367512.0,533382.0,-0.3109778732690642
+UNI,holders_revenue,Uniswap V3,uniswap-v3,6056197.0,5994926.0,0.010220476449584199
+UNI,holders_revenue,Uniswap V4,uniswap-v4,1110797.0,1765465.0,-0.37081901935184214
+CRV,volume,Curve DEX,curve-dex,4639180338.0,3908598066.0,0.18691670508542896
+CRV,volume,Curve LlamaLend,curve-llamalend,20941755.0,2239405.0,8.351481755198368
 CRV,volume,Interest Curve,interest-curve,,,
-CRV,volume,Meteora Dynamic Bonding Curve,meteora-dynamic-bonding-curve,127153201.0,334077163.0,-0.6193897246427467
-CRV,volume,Bubble Curve,bubble-curve,1927.6499999999994,2598.97,-0.25830232746049414
-CRV,volume,Curve Stellar,curve-stellar,49266.46,,
-CRV,fees,Curve DEX,curve-dex,6479508.0,4592245.0,0.4109674026538218
+CRV,volume,Meteora Dynamic Bonding Curve,meteora-dynamic-bonding-curve,125670074.0,314106076.0,-0.599911992788067
+CRV,volume,Bubble Curve,bubble-curve,1895.7699999999993,2624.97,-0.277793650975059
+CRV,volume,Curve Stellar,curve-stellar,56525.46,,
+CRV,fees,Curve DEX,curve-dex,5973041.0,4378256.0,0.3642511995643928
 CRV,fees,Interest Curve,interest-curve,,,
-CRV,fees,Curve Stellar,curve-stellar,5.26,,
-CRV,holders_revenue,Curve DEX,curve-dex,1484937.0,1790624.0,-0.17071534839251568
+CRV,fees,Curve Stellar,curve-stellar,6.05,,
+CRV,holders_revenue,Curve DEX,curve-dex,1443685.0,1643967.0,-0.1218284795254406
 CRV,holders_revenue,Curve Stellar,curve-stellar,0.0,,
-1INCH,volume,1inch Aqua,1inch-aqua,103404743.0,75414642.0,0.37114942480267954
-1INCH,fees,1inch Aqua,1inch-aqua,93793.54999999999,41771.0,1.245422661655215
+1INCH,volume,1inch Aqua,1inch-aqua,103331890.0,75111276.0,0.37571740892805494
+1INCH,fees,1inch Aqua,1inch-aqua,93896.54999999999,42560.0,1.2062159304511275
 1INCH,holders_revenue,1inch Aqua,1inch-aqua,0.0,0.0,
-ORCA,volume,Orca DEX,orca-dex,6896193994.0,7014525045.0,-0.016869431677964734
+ORCA,volume,Orca DEX,orca-dex,6859452137.0,6952859886.0,-0.013434435689993135
 ORCA,volume,Orca Wavebreak,orca-wavebreak,8.58,61.0,-0.859344262295082
-ORCA,fees,Orca DEX,orca-dex,5211249.0,6533941.0,-0.20243402871253352
-ORCA,holders_revenue,Orca DEX,orca-dex,62533.0,268899.0,-0.7674480009222794
-RAY,volume,Raydium AMM,raydium-amm,4509439324.0,4789771806.0,-0.05852731473529409
-RAY,fees,Raydium AMM,raydium-amm,7710926.0,9957887.0,-0.22564636453496612
-RAY,fees,Raydium Pool Creation,raydium-pool-creation,26651.0,43997.0,-0.3942541536922972
-RAY,holders_revenue,Raydium AMM,raydium-amm,925311.0,1194946.0,-0.22564617982737295
+ORCA,fees,Orca DEX,orca-dex,5174518.0,6398441.0,-0.19128456447437744
+ORCA,holders_revenue,Orca DEX,orca-dex,62093.0,255071.0,-0.7565658189288472
+RAY,volume,Raydium AMM,raydium-amm,4489862559.0,4727332071.0,-0.05023330462794561
+RAY,fees,Raydium AMM,raydium-amm,7577602.0,9756089.0,-0.22329511344146205
+RAY,fees,Raydium Pool Creation,raydium-pool-creation,25944.0,43392.0,-0.4021017699115044
+RAY,holders_revenue,Raydium AMM,raydium-amm,909312.0,1170730.0,-0.22329486730501483
 RAY,holders_revenue,Raydium Pool Creation,raydium-pool-creation,0.0,0.0,
-CAKE,volume,PancakeSwap AMM,pancakeswap-amm,936122945.0,1116789763.0,-0.16177334712907823
-CAKE,volume,PancakeSwap StableSwap,pancakeswap-stableswap,21828699.0,12289589.0,0.776194386972583
+CAKE,volume,PancakeSwap AMM,pancakeswap-amm,923032843.0,1112505229.0,-0.17031145657653354
+CAKE,volume,PancakeSwap StableSwap,pancakeswap-stableswap,22418384.0,12186541.0,0.8396019018029809
 CAKE,volume,PancakeSwap AMM V1,pancakeswap-amm-v1,,,
-CAKE,volume,PancakeSwap AMM V3,pancakeswap-amm-v3,19713915718.0,17086360911.0,0.1537808326001361
-CAKE,volume,PancakeSwap Infinity,pancakeswap-infinity,4120719854.0,5682137769.0,-0.2747940966019193
-CAKE,volume,PancakeSwap Prediction,pancakeswap-prediction,9689284.0,9926148.0,-0.023862630297271408
-CAKE,volume,PancakeSwap Lottery,pancakeswap-lottery,70640.98,92541.0,-0.2366520785381615
-CAKE,volume,PancakeSwap X,pancakeswap-x,26637341.0,15211980.0,0.7510765199533526
-CAKE,fees,PancakeSwap AMM,pancakeswap-amm,2347350.0,2792724.0,-0.1594765540740868
-CAKE,fees,PancakeSwap StableSwap,pancakeswap-stableswap,3037.59,1808.97,0.6791820759879932
-CAKE,fees,PancakeSwap AMM V3,pancakeswap-amm-v3,5997507.0,6967177.0,-0.13917688613336507
-CAKE,fees,PancakeSwap Infinity,pancakeswap-infinity,677642.0,840380.0,-0.19364811156857611
-CAKE,holders_revenue,PancakeSwap AMM,pancakeswap-amm,539899.0,642322.0,-0.15945740609849887
-CAKE,holders_revenue,PancakeSwap StableSwap,pancakeswap-stableswap,1216.18,723.35,0.6813160987074031
-CAKE,holders_revenue,PancakeSwap AMM V3,pancakeswap-amm-v3,1053146.0,1349333.0,-0.21950623011517542
-CAKE,holders_revenue,PancakeSwap Infinity,pancakeswap-infinity,83822.0,106547.0,-0.21328615540559565
-GRAIL,volume,Camelot V2,camelot-v2,1015414.0,2626861.0,-0.6134496648280972
-GRAIL,volume,Camelot V3,camelot-v3,46813453.0,76542836.0,-0.38840190086502674
-GRAIL,volume,Camelot V4,camelot-v4,2823995.0,5593999.0,-0.495174203642153
-GRAIL,fees,Camelot V2,camelot-v2,2933.54,7863.259999999999,-0.6269308149546117
-GRAIL,fees,Camelot V3,camelot-v3,12616.0,39237.0,-0.6784667533195708
-GRAIL,fees,Camelot V4,camelot-v4,656.9499999999999,1096.37,-0.4007953519341098
-GRAIL,holders_revenue,Camelot V2,camelot-v2,660.03,1769.0999999999997,-0.6269119891470238
-GRAIL,holders_revenue,Camelot V3,camelot-v3,1377.13,4427.920000000001,-0.6889894126361814
+CAKE,volume,PancakeSwap AMM V3,pancakeswap-amm-v3,19430185324.0,17289631233.0,0.12380565335103351
+CAKE,volume,PancakeSwap Infinity,pancakeswap-infinity,4147305058.0,5617163275.0,-0.2616726886935648
+CAKE,volume,PancakeSwap Prediction,pancakeswap-prediction,9530551.0,10105424.0,-0.05688756849786807
+CAKE,volume,PancakeSwap Lottery,pancakeswap-lottery,64755.98,92164.0,-0.29738314309274766
+CAKE,volume,PancakeSwap X,pancakeswap-x,26532845.0,15506853.0,0.7110399511751353
+CAKE,fees,PancakeSwap AMM,pancakeswap-amm,2315254.0,2781300.0,-0.1675640887354834
+CAKE,fees,PancakeSwap StableSwap,pancakeswap-stableswap,3091.06,1801.5900000000001,0.7157399852352643
+CAKE,fees,PancakeSwap AMM V3,pancakeswap-amm-v3,6195053.0,6906094.0,-0.10295848854649242
+CAKE,fees,PancakeSwap Infinity,pancakeswap-infinity,707663.0,816311.0,-0.1330963321577193
+CAKE,holders_revenue,PancakeSwap AMM,pancakeswap-amm,532515.0,639697.0,-0.16755120002126006
+CAKE,holders_revenue,PancakeSwap StableSwap,pancakeswap-stableswap,1237.33,720.39,0.7175835311428531
+CAKE,holders_revenue,PancakeSwap AMM V3,pancakeswap-amm-v3,1076434.0,1334440.0,-0.19334402445969845
+CAKE,holders_revenue,PancakeSwap Infinity,pancakeswap-infinity,88004.0,105349.0,-0.16464323344312712
+GRAIL,volume,Camelot V2,camelot-v2,1003116.0,2455774.0,-0.59152755913207
+GRAIL,volume,Camelot V3,camelot-v3,46954687.0,73843129.0,-0.364129234014447
+GRAIL,volume,Camelot V4,camelot-v4,2679000.0,5555244.0,-0.5177529555857493
+GRAIL,fees,Camelot V2,camelot-v2,2894.8,7351.999999999999,-0.6062568008705114
+GRAIL,fees,Camelot V3,camelot-v3,12184.0,37714.0,-0.6769369464920189
+GRAIL,fees,Camelot V4,camelot-v4,608.6699999999998,1111.2299999999998,-0.4522556086498745
+GRAIL,holders_revenue,Camelot V2,camelot-v2,650.8299999999999,1655.05,-0.6067611250415396
+GRAIL,holders_revenue,Camelot V3,camelot-v3,1330.1000000000001,4255.950000000001,-0.6874728321526333
 GRAIL,holders_revenue,Camelot V4,camelot-v4,0.0,0.0,
-QUICK,volume,Quickswap Dex,quickswap-dex,69790700.0,180856092.0,-0.6141092112064437
-QUICK,volume,Quickswap V3,quickswap-v3,95448399.0,95731383.0,-0.0029560212245131777
-QUICK,volume,QuickSwap Liquidity Hub,quickswap-liquidity-hub,171766.0,38682.0,3.4404632645674993
+QUICK,volume,Quickswap Dex,quickswap-dex,70708271.0,142754930.0,-0.5046877120110668
+QUICK,volume,Quickswap V3,quickswap-v3,93308576.0,90978088.0,0.02561592633162394
+QUICK,volume,QuickSwap Liquidity Hub,quickswap-liquidity-hub,169886.0,42060.0,3.0391345696623873
 QUICK,volume,Quickswap Hydra,quickswap-hydra,,,
-QUICK,volume,Quickswap V4,quickswap-v4,27238990.0,39362056.0,-0.3079886375853944
-QUICK,fees,Quickswap Dex,quickswap-dex,205315.0,543096.0,-0.6219544979156539
-QUICK,fees,Quickswap V3,quickswap-v3,36535.0,45708.0,-0.20068696945830053
+QUICK,volume,Quickswap V4,quickswap-v4,27243922.0,38833073.0,-0.2984350736291202
+QUICK,fees,Quickswap Dex,quickswap-dex,208068.0,428734.0,-0.5146920934658786
+QUICK,fees,Quickswap V3,quickswap-v3,35322.0,43110.0,-0.18065414057063325
 QUICK,fees,Quickswap Hydra,quickswap-hydra,,,
-QUICK,fees,Quickswap V4,quickswap-v4,7106.29,15415.0,-0.539001621796951
-QUICK,holders_revenue,Quickswap Dex,quickswap-dex,23953.0,63362.0,-0.6219658470376567
-QUICK,holders_revenue,Quickswap V3,quickswap-v3,3291.8299999999995,4231.100000000001,-0.2219919169955807
-QUICK,holders_revenue,Quickswap V4,quickswap-v4,656.11,1428.0300000000004,-0.5405488680209801
-VELO,volume,Velodrome V1,velodrome-v1,591970.0,428841.0,0.38039506483755053
-VELO,volume,Velodrome V2,velodrome-v2,4221350.0,10039992.0,-0.5795464777262771
-VELO,volume,Velodrome V3,velodrome-v3,21485917.0,331510461.0,-0.9351878159887087
-VELO,fees,Velodrome V1,velodrome-v1,287.65,205.39,0.40050635376600613
-VELO,fees,Velodrome V2,velodrome-v2,6418.490000000001,75944.0,-0.9154839091962498
-VELO,fees,Velodrome V3,velodrome-v3,10216.869999999999,168339.0,-0.9393077658771883
-VELO,holders_revenue,Velodrome V1,velodrome-v1,287.65,205.39,0.40050635376600613
-VELO,holders_revenue,Velodrome V2,velodrome-v2,0.0,69600.0,-1.0
-VELO,holders_revenue,Velodrome V3,velodrome-v3,0.0,147864.0,-1.0
-JOE,volume,Joe DEX,joe-dex,7776071.0,7521911.0,0.033789285728055014
-JOE,volume,Joe V2,joe-v2,74536.0,64647.0,0.15296920197379615
-JOE,volume,Joe V2.1,joe-v2.1,8672226.0,90268686.0,-0.9039287444596236
-JOE,volume,Joe V2.2,joe-v2.2,29702847.0,49606435.0,-0.4012299613951295
-JOE,fees,Joe DEX,joe-dex,23191.0,22604.0,0.025968855069899134
-JOE,fees,Joe V2,joe-v2,48.03,20.740000000000006,1.3158148505303755
-JOE,fees,Joe V2.1,joe-v2.1,4869.25,75112.0,-0.9351734742784109
-JOE,fees,Joe V2.2,joe-v2.2,20740.0,37387.0,-0.4452617219889266
-JOE,holders_revenue,Joe DEX,joe-dex,3867.4300000000003,3767.6999999999994,0.026469729543222905
+QUICK,fees,Quickswap V4,quickswap-v4,7890.29,15195.0,-0.4807311615663047
+QUICK,holders_revenue,Quickswap Dex,quickswap-dex,24275.0,50021.0,-0.5147038243937546
+QUICK,holders_revenue,Quickswap V3,quickswap-v3,3177.66,3991.110000000001,-0.20381547990408708
+QUICK,holders_revenue,Quickswap V4,quickswap-v4,729.03,1407.5900000000004,-0.48207219431794784
+VELO,volume,Velodrome V1,velodrome-v1,611114.0,428629.0,0.42574114210657704
+VELO,volume,Velodrome V2,velodrome-v2,4232379.0,9770938.0,-0.5668400515897245
+VELO,volume,Velodrome V3,velodrome-v3,20960314.0,311436796.0,-0.9326980168393462
+VELO,fees,Velodrome V1,velodrome-v1,277.15,205.33,0.34977840549359546
+VELO,fees,Velodrome V2,velodrome-v2,6272.49,56996.0,-0.8899485928837112
+VELO,fees,Velodrome V3,velodrome-v3,9527.81,158691.0,-0.9399599851283311
+VELO,holders_revenue,Velodrome V1,velodrome-v1,277.15,205.33,0.34977840549359546
+VELO,holders_revenue,Velodrome V2,velodrome-v2,0.0,50382.0,-1.0
+VELO,holders_revenue,Velodrome V3,velodrome-v3,0.0,138264.0,-1.0
+JOE,volume,Joe DEX,joe-dex,7875542.0,7210599.0,0.09221744268402667
+JOE,volume,Joe V2,joe-v2,75708.0,63959.0,0.18369580512515832
+JOE,volume,Joe V2.1,joe-v2.1,8847334.0,85957698.0,-0.8970733953345283
+JOE,volume,Joe V2.2,joe-v2.2,28362498.0,45498341.0,-0.3766256664171557
+JOE,fees,Joe DEX,joe-dex,23501.0,21673.0,0.08434457620080284
+JOE,fees,Joe V2,joe-v2,48.34,16.329999999999995,1.9601959583588497
+JOE,fees,Joe V2.1,joe-v2.1,4895.249999999999,72799.0,-0.9327566312724076
+JOE,fees,Joe V2.2,joe-v2.2,20189.0,34486.0,-0.41457403004117616
+JOE,holders_revenue,Joe DEX,joe-dex,3919.6499999999996,3612.4799999999996,0.0850302285410577
 JOE,holders_revenue,Joe V2,joe-v2,0.0,0.0,
-JOE,holders_revenue,Joe V2.1,joe-v2.1,542.3100000000001,11560.349999999999,-0.9530887905642995
-JOE,holders_revenue,Joe V2.2,joe-v2.2,3144.4800000000005,5322.009999999999,-0.40915556340555526
-SUN,volume,SUNSwap V1,sunswap-v1,16185039.0,9212676.0,0.7568227733179805
-SUN,volume,SUNSwap V2,sunswap-v2,78373948.0,106638480.0,-0.2650500269696267
-SUN,volume,SUNSwap V3,sunswap-v3,1215025169.0,1816624515.0,-0.33116328720247395
-SUN,volume,SunSwap V4,sunswap-v4,866321439.0,691061206.0,0.25361029020054704
-SUN,fees,SUNSwap V1,sunswap-v1,48722.0,27591.0,0.7658656808379544
-SUN,fees,SUNSwap V2,sunswap-v2,235120.0,319891.0,-0.26499964050254615
-SUN,fees,SUNSwap V3,sunswap-v3,528474.0,790824.0,-0.331742587478377
-SUN,fees,SunSwap V4,sunswap-v4,430087.0,340594.0,0.2627556562945912
-SUN,holders_revenue,SUNSwap V2,sunswap-v2,39187.0,53316.0,-0.2650048765848901
+JOE,holders_revenue,Joe V2.1,joe-v2.1,551.62,11328.47,-0.9513067519267826
+JOE,holders_revenue,Joe V2.2,joe-v2.2,3099.6300000000006,4989.01,-0.378708401065542
+SUN,volume,SUNSwap V1,sunswap-v1,15731523.0,9644760.0,0.6310953305214437
+SUN,volume,SUNSwap V2,sunswap-v2,79825674.0,105733106.0,-0.24502668066896663
+SUN,volume,SUNSwap V3,sunswap-v3,1214028618.0,1814062082.0,-0.330767877215351
+SUN,volume,SunSwap V4,sunswap-v4,898261959.0,687306561.0,0.30693057504509985
+SUN,fees,SUNSwap V1,sunswap-v1,47361.0,28888.0,0.6394696759900305
+SUN,fees,SUNSwap V2,sunswap-v2,239475.0,317175.0,-0.2449751714353275
+SUN,fees,SUNSwap V3,sunswap-v3,532711.0,789737.0,-0.3254577156699002
+SUN,fees,SunSwap V4,sunswap-v4,446132.0,338703.0,0.3171775862628911
+SUN,holders_revenue,SUNSwap V2,sunswap-v2,39913.0,52863.0,-0.2449728543593818

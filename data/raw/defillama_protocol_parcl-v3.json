@@ -3772,7 +3772,15 @@
           "totalLiquidityUSD": 840
         },
         {
-          "date": 1796519819,
+          "date": 1796515200,
+          "totalLiquidityUSD": 840
+        },
+        {
+          "date": 1796601600,
+          "totalLiquidityUSD": 840
+        },
+        {
+          "date": 1796604059,
           "totalLiquidityUSD": 840
         }
       ],
@@ -9382,9 +9390,21 @@
           }
         },
         {
-          "date": 1796519819,
+          "date": 1796515200,
           "tokens": {
             "USDC": 840.58427
+          }
+        },
+        {
+          "date": 1796601600,
+          "tokens": {
+            "USDC": 840.60563
+          }
+        },
+        {
+          "date": 1796604059,
+          "tokens": {
+            "USDC": 840.60563
           }
         }
       ],
@@ -14994,7 +15014,19 @@
           }
         },
         {
-          "date": 1796519819,
+          "date": 1796515200,
+          "tokens": {
+            "USDC": 840.74918
+          }
+        },
+        {
+          "date": 1796601600,
+          "tokens": {
+            "USDC": 840.74918
+          }
+        },
+        {
+          "date": 1796604059,
           "tokens": {
             "USDC": 840.74918
           }
@@ -18740,7 +18772,15 @@
       "totalLiquidityUSD": 840
     },
     {
-      "date": 1796519819,
+      "date": 1796515200,
+      "totalLiquidityUSD": 840
+    },
+    {
+      "date": 1796601600,
+      "totalLiquidityUSD": 840
+    },
+    {
+      "date": 1796604059,
       "totalLiquidityUSD": 840
     }
   ],
@@ -24350,9 +24390,21 @@
       }
     },
     {
-      "date": 1796519819,
+      "date": 1796515200,
       "tokens": {
         "USDC": 840.58427
+      }
+    },
+    {
+      "date": 1796601600,
+      "tokens": {
+        "USDC": 840.60563
+      }
+    },
+    {
+      "date": 1796604059,
+      "tokens": {
+        "USDC": 840.60563
       }
     }
   ],
@@ -29962,14 +30014,26 @@
       }
     },
     {
-      "date": 1796519819,
+      "date": 1796515200,
+      "tokens": {
+        "USDC": 840.74918
+      }
+    },
+    {
+      "date": 1796601600,
+      "tokens": {
+        "USDC": 840.74918
+      }
+    },
+    {
+      "date": 1796604059,
       "tokens": {
         "USDC": 840.74918
       }
     }
   ],
   "currentChainTvls": {
-    "Solana": 840.58427
+    "Solana": 840.60563
   },
   "raises": [],
   "hacks": [],

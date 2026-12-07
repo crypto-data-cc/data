@@ -1341,7 +1341,11 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1796524943,
+          "date": 1796601600,
+          "totalLiquidityUSD": 0
+        },
+        {
+          "date": 1796611619,
           "totalLiquidityUSD": 0
         }
       ],
@@ -2953,7 +2957,11 @@
           "tokens": {}
         },
         {
-          "date": 1796524943,
+          "date": 1796601600,
+          "tokens": {}
+        },
+        {
+          "date": 1796611619,
           "tokens": {}
         }
       ],
@@ -4565,7 +4573,11 @@
           "tokens": {}
         },
         {
-          "date": 1796524943,
+          "date": 1796601600,
+          "tokens": {}
+        },
+        {
+          "date": 1796611619,
           "tokens": {}
         }
       ]
@@ -11881,8 +11893,12 @@
           "totalLiquidityUSD": 540192
         },
         {
-          "date": 1796524943,
-          "totalLiquidityUSD": 540172
+          "date": 1796601600,
+          "totalLiquidityUSD": 540212
+        },
+        {
+          "date": 1796611619,
+          "totalLiquidityUSD": 540215
         }
       ],
       "tokensInUsd": [
@@ -55262,11 +55278,19 @@
           }
         },
         {
-          "date": 1796524943,
+          "date": 1796601600,
           "tokens": {
-            "USDC": 540160.35615,
-            "SYRUPUSDC": 7.99443,
-            "LBTC": 3.66542
+            "USDC": 540200.51967,
+            "SYRUPUSDC": 7.99368,
+            "LBTC": 3.90282
+          }
+        },
+        {
+          "date": 1796611619,
+          "tokens": {
+            "USDC": 540203.22309,
+            "SYRUPUSDC": 7.9952,
+            "LBTC": 3.94398
           }
         }
       ],
@@ -98647,7 +98671,15 @@
           }
         },
         {
-          "date": 1796524943,
+          "date": 1796601600,
+          "tokens": {
+            "USDC": 540284.62161,
+            "SYRUPUSDC": 6.6873,
+            "LBTC": 8e-05
+          }
+        },
+        {
+          "date": 1796611619,
           "tokens": {
             "USDC": 540284.62161,
             "SYRUPUSDC": 6.6873,
@@ -99943,7 +99975,11 @@
           "totalLiquidityUSD": 0
         },
         {
-          "date": 1796524943,
+          "date": 1796601600,
+          "totalLiquidityUSD": 0
+        },
+        {
+          "date": 1796611619,
           "totalLiquidityUSD": 0
         }
       ],
@@ -101555,7 +101591,11 @@
           "tokens": {}
         },
         {
-          "date": 1796524943,
+          "date": 1796601600,
+          "tokens": {}
+        },
+        {
+          "date": 1796611619,
           "tokens": {}
         }
       ],
@@ -103167,7 +103207,11 @@
           "tokens": {}
         },
         {
-          "date": 1796524943,
+          "date": 1796601600,
+          "tokens": {}
+        },
+        {
+          "date": 1796611619,
           "tokens": {}
         }
       ]
@@ -110483,8 +110527,12 @@
       "totalLiquidityUSD": 540192
     },
     {
-      "date": 1796524943,
-      "totalLiquidityUSD": 540172
+      "date": 1796601600,
+      "totalLiquidityUSD": 540212
+    },
+    {
+      "date": 1796611619,
+      "totalLiquidityUSD": 540215
     }
   ],
   "tokensInUsd": [
@@ -153864,11 +153912,19 @@
       }
     },
     {
-      "date": 1796524943,
+      "date": 1796601600,
       "tokens": {
-        "USDC": 540160.35615,
-        "SYRUPUSDC": 7.99443,
-        "LBTC": 3.66542
+        "USDC": 540200.51967,
+        "SYRUPUSDC": 7.99368,
+        "LBTC": 3.90282
+      }
+    },
+    {
+      "date": 1796611619,
+      "tokens": {
+        "USDC": 540203.22309,
+        "SYRUPUSDC": 7.9952,
+        "LBTC": 3.94398
       }
     }
   ],
@@ -197249,7 +197305,15 @@
       }
     },
     {
-      "date": 1796524943,
+      "date": 1796601600,
+      "tokens": {
+        "USDC": 540284.62161,
+        "SYRUPUSDC": 6.6873,
+        "LBTC": 8e-05
+      }
+    },
+    {
+      "date": 1796611619,
       "tokens": {
         "USDC": 540284.62161,
         "SYRUPUSDC": 6.6873,
@@ -197259,7 +197323,7 @@
   ],
   "currentChainTvls": {
     "Solana-staking": 0,
-    "Solana": 540172.016,
+    "Solana": 540215.16228,
     "staking": 0
   },
   "raises": [
