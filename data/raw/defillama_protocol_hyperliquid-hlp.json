@@ -2976,8 +2976,12 @@
           "totalLiquidityUSD": 143560697
         },
         {
-          "date": 1796613695,
-          "totalLiquidityUSD": 143531726
+          "date": 1796688000,
+          "totalLiquidityUSD": 143148716
+        },
+        {
+          "date": 1796713775,
+          "totalLiquidityUSD": 141259158
         }
       ],
       "tokensInUsd": [
@@ -7401,6 +7405,12 @@
           "date": 1796601600,
           "tokens": {
             "USDC": 143560697.50912
+          }
+        },
+        {
+          "date": 1796688000,
+          "tokens": {
+            "USDC": 143148716.08931
           }
         }
       ],
@@ -11826,6 +11836,12 @@
           "tokens": {
             "USDC": 143583776.18893
           }
+        },
+        {
+          "date": 1796688000,
+          "tokens": {
+            "USDC": 143154502.69493
+          }
         }
       ]
     }
@@ -14780,8 +14796,12 @@
       "totalLiquidityUSD": 143560697
     },
     {
-      "date": 1796613695,
-      "totalLiquidityUSD": 143531726
+      "date": 1796688000,
+      "totalLiquidityUSD": 143148716
+    },
+    {
+      "date": 1796713775,
+      "totalLiquidityUSD": 141259158
     }
   ],
   "tokensInUsd": [
@@ -19205,6 +19225,12 @@
       "date": 1796601600,
       "tokens": {
         "USDC": 143560697.50912
+      }
+    },
+    {
+      "date": 1796688000,
+      "tokens": {
+        "USDC": 143148716.08931
       }
     }
   ],
@@ -23630,10 +23656,16 @@
       "tokens": {
         "USDC": 143583776.18893
       }
+    },
+    {
+      "date": 1796688000,
+      "tokens": {
+        "USDC": 143154502.69493
+      }
     }
   ],
   "currentChainTvls": {
-    "Hyperliquid L1": 143531726.4607
+    "Hyperliquid L1": 141259158.19269
   },
   "raises": [],
   "hacks": [],
@@ -23643,8 +23675,8 @@
     "Hyperliquid",
     "Hyperliquid Bridge",
     "Hyperliquid Earn",
-    "Hyperliquid HLP",
     "Hyperliquid Spot Orderbook",
+    "Hyperliquid HLP",
     "Hyperliquid Perps",
     "Hyperliquid Outcomes"
   ],
